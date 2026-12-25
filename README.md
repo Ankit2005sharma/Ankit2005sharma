@@ -2,7 +2,7 @@
 
 - 🔭 I’m currently working on **BudgetNest( AI powered Personal finance tracker)**
 
-- 🌱 I’m currently learning **python frameworks**
+- 🌱 I’m currently learning **Java basics**
 
 - 📫 How to reach me **ankitshrma891@gmail.com**
 
